@@ -11,10 +11,10 @@ _Please help!_  The reference list is incomplete.  We request citations for peer
 
  ### List of Countries ###
 
-[Argentina](https://github.com/CICE-Consortium/CICE-svn-trunk/wiki/Users,-CICE-v1-through-v5#argentina)\
-[Australia](https://github.com/CICE-Consortium/CICE-svn-trunk/wiki/Users,-CICE-v1-through-v5#australia)\
-[Belgium](https://github.com/CICE-Consortium/CICE-svn-trunk/wiki/Users,-CICE-v1-through-v5#belgium)\
-[Brazil](https://github.com/CICE-Consortium/CICE-svn-trunk/wiki/Users,-CICE-v1-through-v5#brazil)\
+[Argentina](https://github.com/CICE-Consortium/CICE/wiki/Users,-CICE-v1-through-v5#argentina)\
+[Australia](https://github.com/CICE-Consortium/CICE/wiki/Users,-CICE-v1-through-v5#australia)\
+[Belgium](https://github.com/CICE-Consortium/CICE/wiki/Users,-CICE-v1-through-v5#belgium)\
+[Brazil](https://github.com/CICE-Consortium/CICE/wiki/Users,-CICE-v1-through-v5#brazil)\
 [Canada](https://github.com/CICE-Consortium/CICE/wiki/Users,-CICE-v1-through-v5#canada)\
 [Chile](https://github.com/CICE-Consortium/CICE/wiki/Users,-CICE-v1-through-v5#chile)\
 [China](https://github.com/CICE-Consortium/CICE/wiki/Users,-CICE-v1-through-v5#china)\
