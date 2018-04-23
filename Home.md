@@ -1,9 +1,9 @@
-# Welcome to the [CICE-svn-trunk](https://github.com/CICE-Consortium/CICE-svn-trunk) wiki!
+# Welcome to the [CICE-svn-trunk](https://github.com/duvivier/CICE-svn-trunk) wiki!
 
-This repository contains the CICE sea ice numerical model prior to version 6. For additional information on current versions of CICE see the [CICE wiki](https://github.com/CICE-Consortium/CICE/wiki) .     
+This repository contains the CICE sea ice numerical model prior to version 6. For additional information on current versions of CICE see the [CICE wiki](https://github.com/duvivier/CICE/wiki).     
 
 ## Releases  
-Release information from CICE versions prior to version 6 is contained in the [Release Notes](https://github.com/CICE-Consortium/CICE-svn-trunk/releases) for each tagged version of this repository.  These releases are available as branches in this repository or as tarballs from the [Release](https://github.com/CICE-Consortium/CICE-svn-trunk/releases) page.
+A [Version Index](https://github.com/duvivier/CICE-svn-trunk/wiki/Model-Versions-Index) lists numbered releases prior to V6. Each release has detailed release notes with information about that particular release. These releases are available as branches in this repository or as tarballs from the [Release](https://github.com/CICE-Consortium/CICE-svn-trunk/releases) page.
 
 ## Copyright and Licensing information
 The CICE sea ice model code is now [licensed](https://github.com/CICE-Consortium/CICE-svn-trunk/blob/master/LICENSE.pdf) for use through the CICE Consortium.  The previous copyright information is available for each model version in [cice/drivers/cice/CICE.F90](https://github.com/CICE-Consortium/CICE-svn-trunk/blob/master/cice/drivers/cice/CICE.F90). 
