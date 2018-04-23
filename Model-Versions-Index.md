@@ -11,7 +11,4 @@ version | release page | repository | documentation |
 | **CICE4.1** | [release](https://github.com/CICE-Consortium/CICE-svn-trunk/releases/tag/cice-4.1) | [repo](https://github.com/CICE-Consortium/CICE-svn-trunk/tree/svn/tags/release-4.1) | pdf available** | |
 | **CICE4.0** | [release](https://github.com/CICE-Consortium/CICE-svn-trunk/releases/tag/cice-4.0) | [repo](https://github.com/CICE-Consortium/CICE-svn-trunk/tree/svn/tags/release-4.0) | pdf available** | |
 
-**
-This information is available in the pdf documentation for each release, which can be found in [cice/doc/cicedoc.pdf](https://github.com/CICE-Consortium/CICE-svn-trunk/blob/master/cice/doc/cicedoc.pdf).
-
-The [cicedoc/](https://github.com/CICE-Consortium/CICE-svn-trunk/tree/master/cicedoc) directory contains LaTeX files used to create the CICE v5 documentation.  These have now been converted to .rst files for our new [online documentation](https://cice-consortium.github.io/CICE).
+** Documentation: A PDF for each release, which can be found in the cice/doc/cicedoc.pdf. The master [cicedoc/](https://github.com/CICE-Consortium/CICE-svn-trunk/tree/master/cicedoc) directory contains LaTeX files used to create the CICE V5 documentation.  These have now been converted to .rst files for V6 and later for online documentation and PDF generation (see [CICE documentation wiki](https://github.com/duvivier/CICE/wiki/CICE-Documentation)).
