@@ -1,3 +1,4 @@
-version | release page | repository | documentation | DOI |
+version | release page | documentation | DOI |
 ----|:---:|:---:|:---:|---|
-| **CICE4.0** | [release](https://github.com/CICE-Consortium/CICE-svn-trunk/releases/tag/cice-4.0) | [repo](https://github.com/CICE-Consortium/CICE/tree/cice6.0.0.alpha) | [html](http://cice-consortium-cice.readthedocs.io/en/cice6.0.0.alpha/),[pdf](https://media.readthedocs.org/pdf/cice-consortium-cice/cice6.0.0.alpha/cice-consortium-cice.pdf)  | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1205675.svg)](https://doi.org/10.5281/zenodo.1205675) |
+| **CICE4.1** | [release](https://github.com/CICE-Consortium/CICE-svn-trunk/releases/tag/cice-4.1) | available in tarball |
+| **CICE4.0** | [release](https://github.com/CICE-Consortium/CICE-svn-trunk/releases/tag/cice-4.0) | available in tarball |
