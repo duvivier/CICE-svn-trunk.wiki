@@ -1,5 +1,4 @@
-
- # CICE pre version 6 - Users and Citations #
+# CICE pre version 6 - Users and Citations #
 
 This is a list of institutions that use CICE or parts of it (e.g., EVP).   The intent is two-fold,
 1. for users to see what others are doing, to help prevent duplications of effort, and
