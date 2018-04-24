@@ -9,4 +9,4 @@ A [Version Index](https://github.com/duvivier/CICE-svn-trunk/wiki/Model-Versions
 * Copyright information is available for each version of CICE V1 through V5 in [cice/drivers/cice/CICE.F90](https://github.com/CICE-Consortium/CICE-svn-trunk/blob/master/cice/drivers/cice/CICE.F90). 
 
 ## More information
-Please see the [Resource Index](https://github.com/duvivier/CICE/wiki/Resource-Index) for more information about the consortium, developer guidance, how to get testing data, etc.
+Please see the [Resource Index](https://github.com/duvivier/CICE/wiki/Resource-Index) and pages linked at right for further information.
