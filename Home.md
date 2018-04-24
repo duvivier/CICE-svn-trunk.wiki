@@ -5,7 +5,7 @@ This repository contains the CICE sea ice numerical prior to version 6. For info
 Copyright information is available for each version of CICE prior to version 6 in [cice/drivers/cice/CICE.F90](https://github.com/CICE-Consortium/CICE-svn-trunk/blob/master/cice/drivers/cice/CICE.F90).      
 
 ## Releases  
-The [Version Index](https://github.com/duvivier/CICE-svn-trunk/wiki/Model-Versions-Index) of numbered releases prior to version 6 has release specific information. Each release is available as branches in this repository or as tarballs.
+The [Version Index](https://github.com/duvivier/CICE-svn-trunk/wiki/Model-Versions-Index) of numbered releases prior to version 6 has specific information about each release. Each release is available as branches in this repository or as tarballs.
 
 ## Data files
 Some data files included in code distributions from the svn repository are too large to be kept on github.  These are available from our ftp server - please see the [Resource Index](https://github.com/duvivier/CICE/wiki/Resource-Index) for more information. The data directory structure has changed and therefore the data files will need to be moved into the proper directories for the previous releases; this information is available in the pdf documentation for each release.
