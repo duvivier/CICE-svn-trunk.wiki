@@ -11,4 +11,4 @@ The [Version Index](https://github.com/duvivier/CICE-svn-trunk/wiki/CICE-Version
 Some data files included in code distributions from the svn repository are too large to be kept on github.  These are available from our ftp server (see the [Resource Index](https://github.com/duvivier/CICE/wiki/Resource-Index)). The data directory structure has changed and therefore the data files will need to be moved into the proper directories for the previous releases; this information is available in the pdf documentation for each release.
 
 ## More information
-Please see the [Resource Index](https://github.com/duvivier/CICE/wiki/Resource-Index) and pages linked at right for further information.
+See the [Resource Index](https://github.com/duvivier/About-Us/wiki/Resource-Index) and pages linked at right for further information.
